@@ -8,7 +8,7 @@ After more than nine years in the Austrian insurance industry – most recently 
 claims as a *Schadenreferent* – I moved into data science. I know how claims, risk and
 business processes work from the inside, and I'm learning to model them with data.
 
-Currently looking for a **data / BI internship starting April/Mai 2027** in Upper Austria.
+Currently looking for a **data / BI internship starting April/May 2027** in Upper Austria.
 
 ## Tech stack
 
@@ -27,4 +27,4 @@ Later, 3–5 entries like this:
 
 ## Contact
 
-[LinkedIn](https://github.com/philipp-paschinger)
+[LinkedIn](https://www.linkedin.com/in/philipp-paschinger/)
